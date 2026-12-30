@@ -1,13 +1,14 @@
 {
+ "id": "./",
  "name": "Image Clinic",
  "short_name": "Image Clinic",
- "description": "Sua rotina de pele e a Dra. Michelle Diniz, sempre por perto.",
+ "description": "Suas receitas, suas consultas e as notícias da clínica.",
  "lang": "pt-BR",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
  "background_color": "#ffffff",
- "theme_color": "#6a1537",
+ "theme_color": "#ffffff",
  "icons": [
   {
    "src": "icone/192.png",

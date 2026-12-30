@@ -1,5 +1,14 @@
-// Preencha com os dados do projeto no Supabase (Project Settings > API).
-// A chave "publishable" (ou anon) pode ficar aqui. A chave secreta, NUNCA.
-// email:false = cadastro só com o código da clínica (sem e-mail). Para ligar o e-mail, troque para true depois de configurar o SMTP no Supabase.
-// instagram: nome da conta, sem @. whatsapp: número com DDI e DDD, só números (ex.: 5531999999999).
-window.CLINICA={url:'https://xpgfdlguyvxwusjbkcjs.supabase.co',chave:'sb_publishable_ZiYlNPWQOIcWAWBZU5qzaQ_VWCkp6CJ',termo:'1',email:false,teste:true,instagram:'michelledinizdermato',whatsapp:'5531984256223'};
+// Endereço do servidor (Supabase: Project Settings > API Keys).
+// A chave "publishable" pode ficar aqui: quem protege os dados é o banco. A chave SECRETA, nunca.
+const CFG = {
+  app: 'paciente',
+  url: 'https://xpgfdlguyvxwusjbkcjs.supabase.co',
+  chave: 'sb_publishable_ZiYlNPWQOIcWAWBZU5qzaQ_VWCkp6CJ',
+  // false = cadastro sem conferir o e-mail, SÓ para testes com pessoas inventadas.
+  // Troque para true depois de configurar o envio de e-mails no Supabase (passo 5 do LEIA-ME).
+  email: false,
+  teste: true,          // mostra o aviso "versão de teste" no rodapé
+  termo: '1',           // versão do aviso de privacidade
+  instagram: 'michelledinizdermato',
+  whatsapp: '5531984256223',
+};
