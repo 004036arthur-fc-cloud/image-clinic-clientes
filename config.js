@@ -2,8 +2,8 @@
 // A chave "publishable" pode ficar aqui: quem protege os dados é o banco. A chave SECRETA, nunca.
 const CFG = {
   app: 'paciente',
-  url: 'https://xpgfdlguyvxwusjbkcjs.supabase.co',
-  chave: 'sb_publishable_ZiYlNPWQOIcWAWBZU5qzaQ_VWCkp6CJ',
+  url: 'https://ehkhbjrdijzzrguvlrgm.supabase.co',
+  chave: 'sb_publishable_fCV4KRVnNLwW21dJtThfQQ_Vk65nulN',
   // false = cadastro sem conferir o e-mail, SÓ para testes com pessoas inventadas.
   // Troque para true depois de configurar o envio de e-mails no Supabase (passo 5 do LEIA-ME).
   email: false,
